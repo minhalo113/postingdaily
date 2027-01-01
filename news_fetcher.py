@@ -48,7 +48,7 @@ def fetch_top_news():
         print(f"Error fetching news: {e}")
         return ""
 
-def summarize_and_extract_keywords(news_text, model_name="gpt-5-nano"):
+def summarize_and_extract_keywords(news_text, model_name="gpt-6-luna"):
     api_key = os.getenv("OPENAI_API_KEY")
     
     from openai import OpenAI
